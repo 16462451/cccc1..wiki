@@ -1,4 +1,4 @@
-JJ8磁力搜索站  搜索站   JJ8最新地址1：**[www.jr6.tv](http://wwjr6.tv)**
+JJ8磁力搜索站  搜索站   JJ8最新地址1：**[www.jr6.tv](https://wwjr6.tv)**
 
 永久地址：**[www.jr8.tv](https://www.jj8.tv)**
 
